@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <title>POPCAT CLASSIC</title>
+            <style>
+                html, body {
+                    margin: 0;
+                    padding: 0;
+                }
+
+                .container {
+                    height: 100vh;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center; /* horizontal center */
+                    justify-content: flex-start; /* do not vertically center */
+                    background-color: #bdaa90;
+                }
+
+                .title-box {
+                    width: 80%;
+                    margin-top: 2em;
+                }
+
+                .text-box {
+                    width: 100%;
+                    text-align: center;
+                    color: white;
+                    font-size: 80px;
+                    -webkit-text-stroke: 3px black;
+                    background-image: url('imgs/p.png');
+                    background-position: bottom;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                }
+            </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="title-box">
+                <img src="imgs/popcat.svg" alt="popcat">
+            </div>
+            <div class="text-box" id="p">0</div>
+        </div>
+    </body>
+</html>
+</html>
